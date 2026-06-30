@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import s from "./navigation.module.css"
+import s from "./Navigation.module.css"
 const Navigation = () => {
     return (
         <nav className={s.container}>
