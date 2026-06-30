@@ -9,8 +9,10 @@ export const QrCodeScanner = () => {
 
     const scanHandler = (result) => {
         console.log(result)
-        setScanned(result[0].rawValue)
+        if (!result) return
         const prevData = JSON.parse(localStorage.getItem(SCAN_DATA) || "[]")
+        if (prevData.includes(result[0].rawValue)) return
+        setScanned(result[0].rawValue)
         localStorage.setItem(SCAN_DATA, JSON.stringify([...prevData, result[0].rawValue]))
     }
 

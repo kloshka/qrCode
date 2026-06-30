@@ -11,10 +11,10 @@ const Layout = () => {
             {/* <QrCodeGenerator />
             <QrCodeScanner /> */}
             <Routes>
-                <Route path="/generate" element={<QrCodeGenerator />} />
-                <Route path="/scan" element={<QrCodeScanner />} />
-                <Route path="/generate-history" element={<GenerateHistory />} />
-                <Route path="/scan-history" element={<ScanHistory />} />
+                <Route path="/qrCode/generate" element={<QrCodeGenerator />} />
+                <Route path="/qrCode/scan" element={<QrCodeScanner />} />
+                <Route path="/qrCode/generate-history" element={<GenerateHistory />} />
+                <Route path="/qrCode/scan-history" element={<ScanHistory />} />
             </Routes>
         </div>
     )
